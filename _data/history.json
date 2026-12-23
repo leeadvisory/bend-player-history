@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.9.19",
+    "title": "Choose a private beta build in the Windows updater",
+    "topics": [
+      "Interface"
+    ],
+    "changes": [
+      "Enter a tester key to see the Windows builds available to you. Select a version to read the notes, then download and review it before installing. No GitHub account is required for the beta channel.",
+      "Remember the key on your Windows account or forget it in the updater. Playback and saved projects work offline.",
+      "Install for your Windows account with the standalone updater. Save the ZIP for a rollback or open a local copy. Close your DAW before changing versions."
+    ]
+  },
+  {
     "version": "0.9.18",
     "title": "Version history inside About",
     "topics": [
