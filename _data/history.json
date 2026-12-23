@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.9.23",
+    "title": "Tune vocals by ear with a reference tone and compare shifts",
+    "topics": [
+      "Editing",
+      "Interface"
+    ],
+    "changes": [
+      "Open Key shift and play a reference note from C1 to C6 at standard tuning. Change the note and level as your vocal loops.",
+      "Check tuning confidence for the whole recording, a DAW loop, a section or a group of bars. Clearest finds the passage with the strongest reliable reading.",
+      "Switch between Original and Adjusted to hear a pitch change with the same timing. Apply shifts the whole take in one undo step. Cancel discards the preview.",
+      "The reference tone stops when you close the panel and stays out of Prepare WAV and offline exports."
+    ]
+  },
+  {
     "version": "0.9.22",
     "title": "Open the illustrated quick start guide from About",
     "topics": [
