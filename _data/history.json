@@ -1,5 +1,16 @@
 [
   {
+    "version": "0.9.18",
+    "title": "Version history inside About",
+    "topics": [
+      "Interface"
+    ],
+    "changes": [
+      "Click the BEND logo, then choose Version history to open the public changelog in your browser. You can search by version or feature and share a link to a particular update.",
+      "Check for updates still opens the Windows updater. Access to private builds is unchanged."
+    ]
+  },
+  {
     "version": "0.9.17",
     "title": "Review repeated phrases",
     "topics": [
