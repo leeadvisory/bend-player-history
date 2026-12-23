@@ -1,5 +1,16 @@
 [
   {
+    "version": "0.9.22",
+    "title": "Open the illustrated quick start guide from About",
+    "topics": [
+      "Interface"
+    ],
+    "changes": [
+      "Click the BEND logo and choose Quick start guide to open a two-page walkthrough in your PDF viewer. It covers aligning a vocal, adjusting a phrase and exporting a WAV.",
+      "The plug-in includes the guide, so it works offline even after you delete the installer ZIP."
+    ]
+  },
+  {
     "version": "0.9.21",
     "title": "Measure the original tuning and shift the whole vocal",
     "topics": [
