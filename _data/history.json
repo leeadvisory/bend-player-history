@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.9.25",
+    "title": "Queue Windows updates from inside BEND",
+    "topics": [
+      "Interface"
+    ],
+    "changes": [
+      "Download an update from About and choose Install on exit. BEND waits while you save and close your DAW. You can cancel the wait.",
+      "If Windows blocks a folder rename, the updater can now replace the verified files individually. It keeps a backup and stops if a plug-in file is still in use.",
+      "When an update is blocked, the message now shows which step failed and whether setup had administrator access."
+    ]
+  },
+  {
     "version": "0.9.24",
     "title": "A mint, italic BEND wordmark",
     "topics": [
