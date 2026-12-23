@@ -1,5 +1,16 @@
 [
   {
+    "version": "0.9.24",
+    "title": "A mint, italic BEND wordmark",
+    "topics": [
+      "Interface"
+    ],
+    "changes": [
+      "BEND now appears in mint italics alongside a silver-grey PLAYER label in the editor, About screen and Windows setup.",
+      "The drift trace still follows the whole take. Click the logo in About to send a pulse along the curve."
+    ]
+  },
+  {
     "version": "0.9.23",
     "title": "Tune vocals by ear with a reference tone and compare shifts",
     "topics": [
