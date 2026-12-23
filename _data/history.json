@@ -1,0 +1,202 @@
+[
+  {
+    "version": "0.9.17",
+    "title": "Review repeated phrases",
+    "topics": [
+      "Timing",
+      "Editing"
+    ],
+    "changes": [
+      "In 4/4, Find shifts can now flag a repeated phrase that comes back one beat early or late. Choose Review repeat on the Bend page to check the suggestion.",
+      "Move the phrase by one beat or press Esc to dismiss it. BEND leaves the timing alone until you choose.",
+      "The timeline now has three navigation controls — Follow, Find cursor and Fit. We’ve removed Match bars."
+    ]
+  },
+  {
+    "version": "0.9.16",
+    "title": "A new About page and a clearer starting view",
+    "topics": [
+      "Interface",
+      "Editing"
+    ],
+    "changes": [
+      "Click the BEND logo to see the version, edition and update options. The Windows updater lets you choose from available versions.",
+      "Turn hover hints and logo animation on or off. Set fine dragging to 5%, 10% or 20% of normal speed when you hold Shift.",
+      "New users start on Cue with the drift curve above Transients, Follow on and Pickups folded away."
+    ]
+  },
+  {
+    "version": "0.9.15",
+    "title": "Remember your preferred view",
+    "topics": [
+      "Interface"
+    ],
+    "changes": [
+      "BEND remembers your lower display and whether you left Pickups open or closed. A project with its own saved view still opens as you left it."
+    ]
+  },
+  {
+    "version": "0.9.14",
+    "title": "Quicker access to Transients and Pickups",
+    "topics": [
+      "Interface",
+      "Editing"
+    ],
+    "changes": [
+      "Use the peaks button to switch between Transients and your previous view. Fold Pickups away and keep the nudge controls handy.",
+      "Clearer hints show how to drag the waveform to position a vocal. The tools also share a consistent set of icons and hover hints."
+    ]
+  },
+  {
+    "version": "0.9.13",
+    "title": "Compare the edit with steady timing",
+    "topics": [
+      "Timing",
+      "Interface"
+    ],
+    "changes": [
+      "Press Hold for steady to see how the waveform lines up against the edited timing while you listen.",
+      "Auto Drift follows faster, repeating tempo changes more closely."
+    ]
+  },
+  {
+    "version": "0.9.12",
+    "title": "Finer tracking for short tempo changes",
+    "topics": [
+      "Timing"
+    ],
+    "changes": [
+      "When the pulse is clear, Auto Drift can follow tempo changes that happen within the usual two-bar interval."
+    ]
+  },
+  {
+    "version": "0.9.11",
+    "title": "A logo that follows the track",
+    "topics": [
+      "Interface"
+    ],
+    "changes": [
+      "The trace through the BEND logo now responds to the automatic and applied timing corrections. A moving point follows the host playhead."
+    ]
+  },
+  {
+    "version": "0.9.10",
+    "title": "Relink a vocal and keep your edits",
+    "topics": [
+      "Editing",
+      "Timing",
+      "Export"
+    ],
+    "changes": [
+      "If a recording moves, choose Relink to locate the original file and recover the existing edits. Replacing the vocal with a different take is a separate choice.",
+      "Hold for steady lets you hear the difference between a fixed tempo and your timing corrections. The cue marker also makes the start position clearer.",
+      "Improved project recall, offline bouncing and WAV export for vocals with pickups."
+    ]
+  },
+  {
+    "version": "0.9.9",
+    "title": "Keep the selected display in place",
+    "topics": [
+      "Interface"
+    ],
+    "changes": [
+      "Fixed a refresh issue that could switch the lower display back after you chose a different view."
+    ]
+  },
+  {
+    "version": "0.9.8",
+    "title": "Smoother waveform scrolling",
+    "topics": [
+      "Interface"
+    ],
+    "changes": [
+      "The waveform and transient peaks stay steadier as you scroll. You can still place edits with the same precision."
+    ]
+  },
+  {
+    "version": "0.9.7",
+    "title": "One timeline across all four tools",
+    "topics": [
+      "Interface",
+      "Editing"
+    ],
+    "changes": [
+      "Switch between Cue, Section, Bend and Hits without losing your zoom level, the bars in view or your Follow setting."
+    ]
+  },
+  {
+    "version": "0.9.6",
+    "title": "Three ways to see a recording",
+    "topics": [
+      "Interface",
+      "Editing"
+    ],
+    "changes": [
+      "Choose Waveform for the shape of the take, Spectrogram for its frequency content or Transients to spot the starts of words and hits."
+    ]
+  },
+  {
+    "version": "0.9.5",
+    "title": "Tempo suggestions for ambiguous recordings",
+    "topics": [
+      "Timing"
+    ],
+    "changes": [
+      "When the pulse is hard to pin down, you can check an alternative tempo suggestion before settling on the source BPM."
+    ]
+  },
+  {
+    "version": "0.9.4",
+    "title": "Resize the editor",
+    "topics": [
+      "Interface"
+    ],
+    "changes": [
+      "Scale the interface from 75% to 200%. Keyboard shortcuts let you change the size while working."
+    ]
+  },
+  {
+    "version": "0.9.3",
+    "title": "Shift the rest of a take",
+    "topics": [
+      "Timing",
+      "Editing"
+    ],
+    "changes": [
+      "Use Shift from here to move the rest of the vocal from a chosen word onwards. Find shifts can flag possible half-beat changes for review."
+    ]
+  },
+  {
+    "version": "0.9.2",
+    "title": "Draw a section on the waveform",
+    "topics": [
+      "Editing",
+      "Timing"
+    ],
+    "changes": [
+      "Drag across the waveform or drift graph to select a range. Drag vertically to adjust how much timing correction that section receives."
+    ]
+  },
+  {
+    "version": "0.9.1",
+    "title": "Bend one word in isolation",
+    "topics": [
+      "Editing",
+      "Timing"
+    ],
+    "changes": [
+      "Set the left and right edges independently to move a word without disturbing the timing outside the selection. Fit bend zooms in on the edit."
+    ]
+  },
+  {
+    "version": "0.9.0",
+    "title": "Control Auto Drift by section",
+    "topics": [
+      "Timing",
+      "Editing"
+    ],
+    "changes": [
+      "Split the vocal into sections and adjust Auto Drift strength for each one. You can tighten a drifting chorus and leave the verse as it was."
+    ]
+  }
+]
