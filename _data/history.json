@@ -1,5 +1,16 @@
 [
   {
+    "version": "0.9.26",
+    "title": "Silver lettering returns to BEND",
+    "topics": [
+      "Interface"
+    ],
+    "changes": [
+      "The italic BEND logo is silver again, with a mint PLAYER label. The moving pulse glows against the lighter lettering in the plug-in and About screen.",
+      "The Windows installer and updater use the same silver lettering. Audio, timing and project settings are unchanged."
+    ]
+  },
+  {
     "version": "0.9.25",
     "title": "Queue Windows updates from inside BEND",
     "topics": [
