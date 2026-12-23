@@ -1,5 +1,30 @@
 [
   {
+    "version": "0.9.21",
+    "title": "Measure the original tuning and shift the whole vocal",
+    "topics": [
+      "Interface",
+      "Editing",
+      "Export"
+    ],
+    "changes": [
+      "Open Key shift to see how many cents the original take sits sharp or flat against A4 at 440 Hz. Uncertain means there is too little consistent evidence for a correction.",
+      "Match 440 Hz fills in the opposite fine adjustment. Choose Apply to hear it, or set your own semitones and cents.",
+      "The shift follows the session into steady comparison, playback and WAV export without moving the cues."
+    ]
+  },
+  {
+    "version": "0.9.20",
+    "title": "See your licence type and update key separately in About",
+    "topics": [
+      "Interface"
+    ],
+    "changes": [
+      "Tester builds show Preview alongside the source licence, even when you are offline.",
+      "On Windows, reopen About after saving or forgetting a beta key to see its status. Check for updates shows the builds available to you."
+    ]
+  },
+  {
     "version": "0.9.19",
     "title": "Choose a private beta build in the Windows updater",
     "topics": [
