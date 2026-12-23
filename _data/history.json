@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.9.27",
+    "title": "Optional version sharing on Windows",
+    "topics": [
+      "Interface"
+    ],
+    "changes": [
+      "You can now share your installed BEND version when you check for private beta updates. Sharing is off by default and helps us see which builds need support.",
+      "Only the latest reported version and check time are kept per key for 90 days. Untick the option and check again to request removal.",
+      "Playback stays offline. Audio, timing and project settings are unchanged."
+    ]
+  },
+  {
     "version": "0.9.26",
     "title": "Silver lettering returns to BEND",
     "topics": [
