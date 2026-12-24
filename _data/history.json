@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.9.29",
+    "title": "RETIME now installs alongside BEND on Windows",
+    "topics": [
+      "Interface",
+      "Export"
+    ],
+    "changes": [
+      "RETIME has its own VST3 identity. Choose RETIME for new tracks and keep BEND installed for older projects. Existing instances stay on their original version.",
+      "If you installed 0.9.28, both entries may be called RETIME. Click the logo to check the version before starting a new track.",
+      "Use the new Windows installer once. It accepts your existing beta key or a local release ZIP. RETIME and BEND now check for updates separately.",
+      "New WAV exports go to the RETIME folder in Music. Existing audio stays where it is."
+    ]
+  },
+  {
     "version": "0.9.28",
     "title": "New animated logo and editor header",
     "topics": [
