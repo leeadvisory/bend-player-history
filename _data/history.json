@@ -1,5 +1,16 @@
 [
   {
+    "version": "0.9.28",
+    "title": "New animated logo and editor header",
+    "topics": [
+      "Interface"
+    ],
+    "changes": [
+      "Click the new logo to open About and try the animation. During playback the small logo follows the timing of your recording.",
+      "The instrument keeps the same plug-in ID, project settings and installation folder. For this upgrade, open the updater included in the new download."
+    ]
+  },
+  {
     "version": "0.9.27",
     "title": "Optional version sharing on Windows",
     "topics": [
